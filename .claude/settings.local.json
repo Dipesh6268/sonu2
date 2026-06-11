@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/test/**)",
+      "Bash(npx create-next-app@latest sonu --typescript --tailwind --app --no-eslint --import-alias '@/*' --skip-git)",
+      "Bash(cd /d)",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(pkill -f \"npm run dev\")",
+      "Bash(npm run *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__computer",
+      "Bash(mkdir -p app/sections app/utils)",
+      "Bash(pkill -f \"next dev\")",
+      "mcp__Claude_in_Chrome__browser_batch",
+      "mcp__Claude_in_Chrome__read_console_messages",
+      "Bash(node -e \"const fs=require\\('fs'\\); const pkg=JSON.parse\\(fs.readFileSync\\('package.json'\\)\\); console.log\\('deps:', Object.keys\\(pkg.dependencies\\).join\\(', '\\)\\)\")",
+      "Bash(mkdir -p public/videos public/images)",
+      "Bash(curl -L --max-time 60 -o public/videos/hero.mp4 \"https://videos.pexels.com/video-files/3618541/3618541-hd_1920_1080_24fps.mp4\")",
+      "Bash(curl -L --max-time 90 -s -o film-1.mp4 \"https://assets.mixkit.co/videos/52537/52537-720.mp4\")",
+      "Bash(curl -L --max-time 90 -s -o film-4.mp4 \"https://assets.mixkit.co/videos/2786/2786-720.mp4\")",
+      "Bash(curl -L --max-time 90 -s -o preview-1.mp4 \"https://assets.mixkit.co/videos/4373/4373-360.mp4\")",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__Claude_in_Chrome__find",
+      "mcp__Claude_in_Chrome__form_input",
+      "mcp__Claude_in_Chrome__resize_window",
+      "mcp__Claude_in_Chrome__javascript_tool",
+      "Bash(taskkill //PID 21380 //F)",
+      "Bash(npm list *)"
+    ]
+  }
+}
